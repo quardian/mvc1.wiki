@@ -25,7 +25,8 @@
   * POST, PUT, PATCH
 
 * HTTP 메시지 바디의 데이터를 InputStream을 사용해서 직접 읽을 수 있다.
-`protected void service(HttpServletRequest request, HttpServletResponse response) throws ServletException, IOException {
+```java
+protected void service(HttpServletRequest request, HttpServletResponse response) throws ServletException, IOException {
 
         String title = "HTTP BODY STRING";
         StringBuffer bodyHtml = new StringBuffer();
@@ -43,7 +44,8 @@
         bodyHtml.append( String.format(fmtLine, "HTTP BODY STRING -- END") );
 
         ServeltUtils.writeHtml( response, title, bodyHtml.toString() );
-    }`
+    }
+```
 
 
 
